@@ -1,0 +1,123 @@
+{
+  "id": "/salud/test/",
+  "name": "Salud test",
+  "short_name": "Salud test",
+  "description": "Zdrowie bliskich: pomiary, wyniki badań, objawy, szczepienia i zabiegi.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbfcfa",
+  "theme_color": "#fbfcfa",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Zanotuj objaw",
+      "short_name": "Objaw",
+      "url": "./?dodaj=objaw",
+      "icons": [
+        {
+          "src": "icons/shortcut-objaw-96.png",
+          "sizes": "96x96",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/shortcut-objaw-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    {
+      "name": "Zapisz pomiar",
+      "short_name": "Pomiar",
+      "url": "./?dodaj=pomiar",
+      "icons": [
+        {
+          "src": "icons/shortcut-pomiar-96.png",
+          "sizes": "96x96",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/shortcut-pomiar-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    {
+      "name": "Zapisz lek",
+      "short_name": "Lek",
+      "url": "./?dodaj=lek",
+      "icons": [
+        {
+          "src": "icons/shortcut-lek-96.png",
+          "sizes": "96x96",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/shortcut-lek-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    },
+    {
+      "name": "Zapisz wydarzenie",
+      "short_name": "Wydarzenie",
+      "url": "./?dodaj=wydarzenie",
+      "icons": [
+        {
+          "src": "icons/shortcut-wydarzenie-96.png",
+          "sizes": "96x96",
+          "type": "image/png",
+          "purpose": "any maskable"
+        },
+        {
+          "src": "icons/shortcut-wydarzenie-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any maskable"
+        }
+      ]
+    }
+  ]
+}
